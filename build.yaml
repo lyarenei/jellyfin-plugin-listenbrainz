@@ -17,7 +17,5 @@ artifacts:
   - "Jellyfin.Plugin.ListenBrainz.MusicBrainzApi.dll"
 changelog: >
   This version contains the following changes:
-    - Migration system for plugin configuration file
-    - Re-matching playlists after a set time
-    - Improvements to playlist sync mechanism
-    - Other under-the-hood fixes
+    - Fix fallback matching during playlist sync
+
