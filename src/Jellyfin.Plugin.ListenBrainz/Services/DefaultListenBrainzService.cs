@@ -320,7 +320,7 @@ public class DefaultListenBrainzService : IListenBrainzService
     /// <inheritdoc />
     public async Task<Playlist> GetPlaylistAsync(UserConfig config, string playlistId, CancellationToken cancellationToken)
     {
-        var request = new GetPlaylistRequest(playlistId, false)
+        var request = new GetPlaylistRequest(playlistId)
         {
             ApiToken = config.PlaintextApiToken,
             BaseUrl = _pluginConfig.ListenBrainzApiUrl,
