@@ -112,6 +112,12 @@ public class DefaultPlaylistTrackMatcher : IPlaylistTrackMatcher
         }
 
         // At this point, no matching with IDs can be done, so try plaintext matching.
+        if (string.IsNullOrEmpty(track.Title))
+        {
+            _logger.LogDebug("No match found for track without a title");
+            return null;
+        }
+
         // Not using the candidates list as this is easier and more efficient.
         var searchCandidates = SearchJellyfinItems(user, track.Title);
 

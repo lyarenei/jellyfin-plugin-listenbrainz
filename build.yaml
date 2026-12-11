@@ -1,7 +1,7 @@
 ---
 name: "ListenBrainz"
 guid: "59B20823-AAFE-454C-A393-17427F518631"
-version: "6.6.2.1"
+version: "6.6.3.2"
 targetAbi: "10.11.0.0"
 framework: "net9.0"
 overview: "Track your music habits with ListenBrainz."
@@ -17,7 +17,5 @@ artifacts:
   - "Jellyfin.Plugin.ListenBrainz.MusicBrainzApi.dll"
 changelog: >
   This version contains the following changes:
-    - Migration system for plugin configuration file
-    - Re-matching playlists after a set time
-    - Improvements to playlist sync mechanism
-    - Other under-the-hood fixes
+    - Fix fallback matching during playlist sync
+
